@@ -1,0 +1,30 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Next.js / Frontend
+.next/
+out/
+dist/
+build/
+
+# Env
+.env
+.env.local
+.env*.local
+
+# Backend PHP (kalo backend lu PHP)
+vendor/
+
+# Umum
+*.lognode_modules/
+**/node_modules/
+.next/
+out/
+dist/
+build/
+.env
+.env.local
+.env*.local
+*.log
+.DS_Store

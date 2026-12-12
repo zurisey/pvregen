@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #F0EAD2;
+  color: #6C584C;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar halus untuk wadah tabel & sheet */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #A98467;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-track {
+  background: #F0EAD2;
+}
